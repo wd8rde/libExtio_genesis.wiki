@@ -2,7 +2,7 @@ What I have figure out so far,
 
 The G59 micro-controller represents its self as a USB HID device with a Vendor ID of 0xfffe and a Product id of 0x1970. The G11 uses a Product ID of 0x1971.
 
-HID Commands for the Genesis are always a block of 64 bytes, in which all unused bytes are filled with 0x00. The first 8 bytes are an ASCII command, padded to the end  of the eight byte block with ASCII spaces (0x20). The command block is followed by two argument blocks, ARG block 1 is eight bytes long. ARG block 2 is 48 bytes long.
+HID Commands, and Events, for the Genesis are always a block of 64 bytes, in which all unused bytes are filled with 0x00. The first 8 bytes are an ASCII command, padded to the end  of the eight byte block with ASCII spaces (0x20). The command block is followed by two argument blocks, ARG block 1 is eight bytes long. ARG block 2 is 48 bytes long.
 
     HID buffer Offset: Description
     0x00 - 0x07      : Command padded with 0x20
@@ -55,3 +55,11 @@ Commands:
     * Offset 0x14 set to 0x03.
 * TX_OFF   - Disable Transmit mode.
     * Offset 0x14 set to 0x00.
+
+Events:
+* TX_ON    - Sent when Key or paddle is first depressed
+* DOT_ON   - Sent when key or dot paddle is depressed. If keyer is in Iambic mode this will be sent at the dot rate.
+* DOT_OFF  - Sent when key or dot paddle is released. If keyer is in Iambic mode this will be sent at the dot rate.
+* DASH_ON  - Sent when dash paddle is depressed. If keyer is in Iambic mode this will be sent at the dash rate.
+* DASH_OFF - Sent when dash paddle is released. If keyer is in Iambic mode this will be sent at the dash rate.
+* PWR_SWR  - Sent periodically when unit is in transmit mode.
