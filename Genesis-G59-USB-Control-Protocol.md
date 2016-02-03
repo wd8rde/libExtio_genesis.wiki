@@ -22,7 +22,7 @@ Commands:
 * ATT_OFF  - Turn off -10dB RF attenuator.  
     * No argument data.
 * K_MODE
-* K_RATION
+* K_RATIO
 * K_SPEED
 * LINE/MIC - Enable/Disable Single sound card support.
     * Offset 0x14 set to 0x01 from on, 0x00 for off.
