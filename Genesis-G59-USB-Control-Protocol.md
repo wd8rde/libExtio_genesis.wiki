@@ -21,9 +21,16 @@ Commands:
     * No argument data.
 * ATT_OFF  - Turn off -10dB RF attenuator.  
     * No argument data.
-* K_MODE
-* K_RATIO
-* K_SPEED
+* K_MODE   - Keyer Mode
+    * Offset 0x14 set to 0x00 is not valid.
+    * Offset 0x14 set to 0x01 for manual (straight key) operation.
+    * Offset 0x14 set to 0x02 for iambic operation.
+    * Offset 0x14 add 0x01 to current value for Rev-B keyer operation (only valid for iambic mode).
+    * Offset 0x14 add 0x02 to current value for reversed paddle operation (only valid for iambic mode).
+* K_RATIO - Keyer weight ratio.
+    * Offset 0x14 set to tenths of ratio. Valid range is (1.0 - 5.0). ie 1.0 is 0x0a, 1.1 is 0xb, 3.0 is 0x1e, and 5.0 is 0x32.
+* K_SPEED - keyer speed.
+    * Offset 0x14 set to 520/wpm. ie 13 wpm is 0x28.
 * LINE/MIC - Enable/Disable Single sound card support.
     * Offset 0x14 set to 0x01 from on, 0x00 for off.
 * MONITOR
