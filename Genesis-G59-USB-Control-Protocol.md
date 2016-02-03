@@ -53,5 +53,5 @@ Commands:
 * TRV_OFF
 * TX_ON    - Enable Transmit mode.
     * Offset 0x14 set to 0x03.
-* TX_OFF   - Diable Transmit mode.
+* TX_OFF   - Disable Transmit mode.
     * Offset 0x14 set to 0x00.
