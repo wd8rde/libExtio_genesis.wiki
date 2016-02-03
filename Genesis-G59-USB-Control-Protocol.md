@@ -30,7 +30,7 @@ Commands:
 * K_RATIO - Keyer weight ratio.
     * Offset 0x14 set to tenths of ratio. Valid range is (1.0 - 5.0). ie 1.0 is 0x0a, 1.1 is 0xb, 3.0 is 0x1e, and 5.0 is 0x32.
 * K_SPEED - keyer speed.
-    * Offset 0x14 set to 520/wpm. ie 13 wpm is 0x28.
+    * Offset 0x14 set to 520/wpm. Valid range is 7-128 ie 13 wpm is 0x28.
 * LINE/MIC - Enable/Disable Single sound card support.
     * Offset 0x14 set to 0x01 from on, 0x00 for off.
 * MONITOR
