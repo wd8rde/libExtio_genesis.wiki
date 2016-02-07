@@ -11,7 +11,8 @@ For an explanation of what I found out about the USB protocol that controls the 
 ***
 Feb 6, 2016:
 Sorry for the long wait. I have finally gotten the PTT, Key, and Paddling handling in. In the process I have switched over to using libhidapi, so if you are on Ubuntu you will need to install the libhidapi-dev package:
-sudo apt-get install libhidapi-dev libhidapi-hidraw0 libhidapi-libusb0
+
+    sudo apt-get install libhidapi-dev libhidapi-hidraw0 libhidapi-libusb0
 
 The ini file now gets written with defaults if you don't have one. The keyer settings are in the ini file. It defaults to 13WPM, Iambic disabled, ratio 3.0. With these settings you can use the software keyer in OpenExpertSDR. 
 If you want to use the Genesis built in keyer:
